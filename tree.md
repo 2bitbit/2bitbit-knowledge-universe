@@ -1764,8 +1764,6 @@ D:\Notes
 │   └── 流：内存复用.md
 ├── 自动化/
 │   └── playwright codegen录制操作，cloakbrowser执行操作--以无限白嫖新用户福利为例.md
-├── 附件/
-│   └── .gitkeep
 ├── 隐藏起来不让看/
 │   └── 保研指南.md
 ├── 非CS/
@@ -1813,5 +1811,6 @@ D:\Notes
 ├── obsidian常用regex.md
 ├── 做演示的工作流.md
 ├── 反直觉的悖论（没学会）.md
+├── 模型礼赞.md
 └── ！ ！TODO！ ！.md
 ```
